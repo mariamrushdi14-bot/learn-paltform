@@ -1,0 +1,14 @@
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\bin\Debug\net10.0\learn-platform.exe
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\bin\Debug\net10.0\learn-platform.deps.json
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\bin\Debug\net10.0\learn-platform.runtimeconfig.json
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\bin\Debug\net10.0\learn-platform.dll
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\bin\Debug\net10.0\learn-platform.pdb
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.AssemblyInfoInputs.cache
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.AssemblyInfo.cs
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.csproj.CoreCompileInputs.cache
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.dll
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\refint\learn-platform.dll
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.pdb
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.genruntimeconfig.cache
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\ref\learn-platform.dll
