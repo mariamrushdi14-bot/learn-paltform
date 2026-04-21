@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("learn-platform")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6dd2570491d68761494d70d6adc5e4eef9d35a08")]
 [assembly: System.Reflection.AssemblyProductAttribute("learn-platform")]
 [assembly: System.Reflection.AssemblyTitleAttribute("learn-platform")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

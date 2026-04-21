@@ -12,3 +12,4 @@ C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\r
 C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.pdb
 C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.genruntimeconfig.cache
 C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\ref\learn-platform.dll
+C:\Users\mohamed3\source\repos\learn-platform\learn-platform\obj\Debug\net10.0\learn-platform.sourcelink.json

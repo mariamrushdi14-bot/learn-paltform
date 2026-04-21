@@ -4,6 +4,8 @@
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Welcom in our platform");
+
             Students students = new Students
             {
                 id = 1,
