@@ -1,0 +1,28 @@
+﻿using learn_platform.Interfaces;
+using learn_platform.models;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace learn_platform.Service
+{
+   
+        internal class StudentService : IStudentService
+        {
+            public void showStudentData(Students students)
+            {
+                Console.ForegroundColor = ConsoleColor.Blue;
+                Console.WriteLine($"Student id : {students.id}");
+                Console.WriteLine($"Sudent name : {students.Firstname} {students.Lastname}");
+                Console.WriteLine($"Student level : {students.level}");
+                Console.WriteLine("Courses : ");
+                foreach (var item in students.enrollments)
+                {
+                    Console.WriteLine($"-course id : {item.courseID}");
+                }
+
+            }
+        }
+    
+}
+
